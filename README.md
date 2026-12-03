@@ -4,8 +4,14 @@ A database of physically based values for CG artists.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://physicallybased.info/images/meta/database-dark.webp">
-    <img alt="Screenshot of the web implementation" src="https://physicallybased.info/images/meta/database.webp">
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://physicallybased.info/images/meta/database-dark.webp"
+    />
+    <img
+      alt="Screenshot of the web implementation"
+      src="https://physicallybased.info/images/meta/database.webp"
+    />
   </picture>
 </p>
 
@@ -34,6 +40,7 @@ Access the API and documentation at [https://api.physicallybased.info/v2](https:
 
 See what others have made with the data:
 
+- Blender [Add-on](https://extensions.blender.org/approval-queue/physically-based) by [Alessandro-Bussi](https://extensions.blender.org/author/97785/)
 - Blender [Photographer 5](https://chafouin.gumroad.com/l/photographer5) by [chafouin](https://mastodon.gamedev.place/@chafouin)
 - Blender [Remote Asset Library](https://blender.physicallybased.info/) by [AntonPalmqvist](https://github.com/AntonPalmqvist)
 - Web [Materially](https://artofpilgrim.github.io/materially/) by [Pilgrim](https://www.artstation.com/art_of_pilgrim)
@@ -50,7 +57,6 @@ Contributions are welcome! Whether you want to add new entries, corrections, or 
 The database is made available under the [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode) license, which means you are free to use, modify, and distribute its content without any restrictions, even for commercial purposes.
 
 Shader ball used for renders is from [ASWF USD WG](https://github.com/usd-wg/assets/tree/main/full_assets/StandardShaderBall) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
 
 <!-- ## Shader Ball
 
