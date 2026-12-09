@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/components/schemas/Material.json",
   "header": {
-    "schemaVersion": 2.2,
-    "updated": 202611031901,
+    "schemaVersion": 2.3,
+    "updated": 202612090821,
     "license": "CC0 1.0 Universal",
     "origin": "https://api.physicallybased.info/v2/materials",
     "deprecated": false
@@ -1966,6 +1966,7 @@
       "metalness": 0,
       "roughness": 0,
       "ior": 1.5,
+      "coatIor": 1.6,
       "category": ["Manmade"],
       "description": "Modern car paints are nearly always an acrylic polyurethane \"enamel\" with a pigmented basecoat and a clear topcoat. It may be described as \"acrylic\", \"acrylic enamel\", \"urethane\", etc. and the clearcoat in particular may be described as a lacquer. The size of the metal flakes in metallic paints is typically between 100 to 400 microns in diameter. Modern automobile paint is applied in several layers, with a total thickness of around 100 μm (0.1mm).",
       "tags": ["acrylic", "coat", "lacquer"],
@@ -6018,7 +6019,7 @@
         }
       ],
       "metalness": 0,
-      "roughness": 0.35,
+      "roughness": 0.15,
       "ior": 1.68,
       "subsurfaceRadius": [0.3, 0.5, 0.3],
       "thinFilmThickness": [200, 700, 400],
