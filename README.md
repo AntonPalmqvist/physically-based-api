@@ -41,8 +41,9 @@ Access the API and documentation at [https://api.physicallybased.info/v2](https:
 See what others have made with the data:
 
 - Blender [Add-on](https://extensions.blender.org/approval-queue/physically-based) by [Alessandro-Bussi](https://extensions.blender.org/author/97785/)
-- Blender [Photographer 5](https://chafouin.gumroad.com/l/photographer5) by [chafouin](https://mastodon.gamedev.place/@chafouin)
+- Blender [Add-on](https://chafouin.gumroad.com/l/photographer5) by [chafouin](https://mastodon.gamedev.place/@chafouin)
 - Blender [Remote Asset Library](https://blender.physicallybased.info/) by [AntonPalmqvist](https://github.com/AntonPalmqvist)
+- Houdini [Script](https://github.com/robomatik/physically_based_browser) by [robomatik](https://github.com/robomatik)
 - Web [Materially](https://artofpilgrim.github.io/materially/) by [Pilgrim](https://www.artstation.com/art_of_pilgrim)
 - Web [MaterialXLab](https://kwokcb.github.io/MaterialXLab/javascript/PhysicallyBasedMaterialX_out.html) by [kwokcb](https://github.com/kwokcb)
 - Web [Physically Based](https://physicallybased.info) by [AntonPalmqvist](https://github.com/AntonPalmqvist)
