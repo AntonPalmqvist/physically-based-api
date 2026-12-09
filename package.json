@@ -24,12 +24,12 @@
   "homepage": "https://api.physicallybased.info/",
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
-    "@redocly/cli": "^2.84.0",
-    "@scalar/api-reference": "^1.84.0",
+    "@redocly/cli": "^2.87.0",
+    "@scalar/api-reference": "^1.86.1",
     "http-server": "^14.1.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.2",
-    "sharp": "^0.35.5"
+    "lint-staged": "^17.6.3",
+    "sharp": "^0.35.6"
   },
   "lint-staged": {
     "./deploy/v2/{cameras,materials,lightsources,lenses}.json": [
