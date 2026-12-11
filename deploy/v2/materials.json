@@ -2,7 +2,7 @@
   "$schema": "../../schemas/components/schemas/Material.json",
   "header": {
     "schemaVersion": 2.3,
-    "updated": 202612090821,
+    "updated": 202612110824,
     "license": "CC0 1.0 Universal",
     "origin": "https://api.physicallybased.info/v2/materials",
     "deprecated": false
@@ -8464,7 +8464,7 @@
       ],
       "density": [4540],
       "thinFilmIor": 2.488,
-      "thinFilmThickness": [20, 300],
+      "thinFilmThickness": [20, 300, 180],
       "category": ["Metal"],
       "group": "Titanium",
       "description": "Titanium can be colorized by a process called anodization. It creates a layer of titanium dioxide by supplying different voltages which results in different thickness and color. Additional colors can be achieved by adding dyes.",
