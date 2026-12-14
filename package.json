@@ -23,12 +23,12 @@
   },
   "homepage": "https://api.physicallybased.info/",
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "@redocly/cli": "^2.87.0",
-    "@scalar/api-reference": "^1.86.1",
+    "@biomejs/biome": "^2.6.11",
+    "@redocly/cli": "^2.91.0",
+    "@scalar/api-reference": "^1.88.0",
     "http-server": "^14.1.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.0",
     "sharp": "^0.35.6"
   },
   "lint-staged": {
