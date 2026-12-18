@@ -45,6 +45,7 @@ See what others have made with the data:
 - Blender [Remote Asset Library](https://blender.physicallybased.info/) by [AntonPalmqvist](https://github.com/AntonPalmqvist)
 - Cinema 4D [Add-on](https://ermkv.gumroad.com/l/PBRef) by [Georgiy Ermakov](https://ermkv.gumroad.com/)
 - Houdini [Script](https://github.com/robomatik/physically_based_browser) by [robomatik](https://github.com/robomatik)
+- Maya (RenderMan) [Script](https://github.com/lekastor/pb_renderman) by [lekastor](https://github.com/lekastor)
 - Web [Materially](https://artofpilgrim.github.io/materially/) by [Pilgrim](https://www.artstation.com/art_of_pilgrim)
 - Web [MaterialXLab](https://kwokcb.github.io/MaterialXLab/javascript/PhysicallyBasedMaterialX_out.html) by [kwokcb](https://github.com/kwokcb)
 - Web [Physically Based](https://physicallybased.info) by [AntonPalmqvist](https://github.com/AntonPalmqvist)
