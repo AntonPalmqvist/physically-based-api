@@ -94,7 +94,7 @@
             "example": 1
           },
           "transmissionDepth": {
-            "description": "Controls the depth into the volume at which the Transmission Color is realized.",
+            "description": "Controls the depth into the volume at which the Transmission Color is realized. Specified in centimeters.",
             "type": "number",
             "example": 0.1
           },
