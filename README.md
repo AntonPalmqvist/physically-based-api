@@ -40,7 +40,6 @@ Access the API and documentation at [https://api.physicallybased.info/v2](https:
 
 See what others have made with the data:
 
-- Blender [Add-on](https://extensions.blender.org/approval-queue/physically-based) by [Alessandro-Bussi](https://extensions.blender.org/author/97785/)
 - Blender [Add-on](https://chafouin.gumroad.com/l/photographer5) by [chafouin](https://mastodon.gamedev.place/@chafouin)
 - Blender [Remote Asset Library](https://blender.physicallybased.info/) by [AntonPalmqvist](https://github.com/AntonPalmqvist)
 - Cinema 4D [Add-on](https://ermkv.gumroad.com/l/PBRef) by [Georgiy Ermakov](https://ermkv.gumroad.com/)
