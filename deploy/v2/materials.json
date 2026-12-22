@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/components/schemas/Material.json",
   "header": {
-    "schemaVersion": 2.2,
-    "updated": 202611031901,
+    "schemaVersion": 2.3,
+    "updated": 202612211720,
     "license": "CC0 1.0 Universal",
     "origin": "https://api.physicallybased.info/v2/materials",
     "deprecated": false
@@ -1122,6 +1122,7 @@
       "roughness": 0,
       "ior": 1.5,
       "transmission": 1,
+      "transmissionDepth": 0.02,
       "density": [1060, 1100],
       "category": ["Organic"],
       "references": [
@@ -1966,6 +1967,7 @@
       "metalness": 0,
       "roughness": 0,
       "ior": 1.5,
+      "coatIor": 1.6,
       "category": ["Manmade"],
       "description": "Modern car paints are nearly always an acrylic polyurethane \"enamel\" with a pigmented basecoat and a clear topcoat. It may be described as \"acrylic\", \"acrylic enamel\", \"urethane\", etc. and the clearcoat in particular may be described as a lacquer. The size of the metal flakes in metallic paints is typically between 100 to 400 microns in diameter. Modern automobile paint is applied in several layers, with a total thickness of around 100 μm (0.1mm).",
       "tags": ["acrylic", "coat", "lacquer"],
@@ -6018,7 +6020,7 @@
         }
       ],
       "metalness": 0,
-      "roughness": 0.35,
+      "roughness": 0.15,
       "ior": 1.68,
       "subsurfaceRadius": [0.3, 0.5, 0.3],
       "thinFilmThickness": [200, 700, 400],
@@ -8463,7 +8465,7 @@
       ],
       "density": [4540],
       "thinFilmIor": 2.488,
-      "thinFilmThickness": [20, 300],
+      "thinFilmThickness": [20, 300, 180],
       "category": ["Metal"],
       "group": "Titanium",
       "description": "Titanium can be colorized by a process called anodization. It creates a layer of titanium dioxide by supplying different voltages which results in different thickness and color. Additional colors can be achieved by adding dyes.",
