@@ -23,8 +23,8 @@
   },
   "homepage": "https://api.physicallybased.info/",
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
-    "@redocly/cli": "^2.97.0",
+    "@biomejs/biome": "^2.6.12",
+    "@redocly/cli": "^2.99.0",
     "@scalar/api-reference": "^1.89.0",
     "http-server": "^14.1.1",
     "husky": "^9.1.7",
