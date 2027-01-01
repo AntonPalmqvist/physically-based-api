@@ -27,7 +27,7 @@ A database of physically based values for CG artists.
   - [materials.json](deploy/v2/materials.json) `215 KB`
   - [lightsources.json](deploy/v2/lightsources.json) `46 KB`
   - [cameras.json](deploy/v2/cameras.json) `178 KB`
-  - [lenses.json](deploy/v2/lenses.json) (coming in v2.3)
+  - [lenses.json](deploy/v2/lenses.json) (coming in v2.4)
 - API Access: Connect your tools to the API to get the latest updates from the database
 - Community-Driven: Contribute new materials or improve existing ones
 - Free License: All data is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode)

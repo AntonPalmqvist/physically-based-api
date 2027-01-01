@@ -289,7 +289,7 @@
     {
       "$schema": "../../schemas/components/schemas/Material.json",
       "header": {
-        "schemaVersion": 2.1,
+        "schemaVersion": 2.3,
         "updated": 202603231920,
         "license": "CC0 1.0 Universal",
         "origin": "https://api.physicallybased.info/v2/materials",

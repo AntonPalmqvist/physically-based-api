@@ -6,7 +6,7 @@
     "schemaVersion": {
       "description": "Schema version.",
       "type": "number",
-      "example": 2.0
+      "const": 2.3
     },
     "updated": {
       "description": "Date updated, in YYYYMMDDHHmm format.",

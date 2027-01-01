@@ -48,14 +48,29 @@
                   "maxItems": 2
                 },
                 "aperture": {
-                  "description": "Max and min aperture size.",
-                  "type": "array",
-                  "items": {
-                    "type": "number"
+                  "description": "Aperture of the lens. tStop = fStop / √transmission.",
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "fStop": {
+                      "description": "Max and min aperture size.",
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "example": [2.9, 22],
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    "transmission": {
+                      "description": "Amount of light transmitted by the lens, between 0 and 1. Assumed constant across the aperture range. This is the absolute light throughput of the whole image and is not included in the vignetting values, which are relative to the image center.",
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "example": 0.87
+                    }
                   },
-                  "example": [2.9, 22],
-                  "minItems": 2,
-                  "maxItems": 2
+                  "required": ["fStop"]
                 },
                 "blades": {
                   "description": "Number of diaphragm blades.",
@@ -71,6 +86,153 @@
                   "description": "The squeeze factor of an anamorphic lens.",
                   "type": "number",
                   "example": 1.8
+                },
+                "distortion": {
+                  "description": "Geometric lens distortion using the OpenCV Brown-Conrady model, as used by OpenCV's calibrateCamera and supported by tools such as Unreal Engine, Houdini/Karma, Natron and ffmpeg. The coefficients follow the OpenCV convention: a radial polynomial in normalized image coordinates (radius divided by focal length), with p1/p2 as tangential coefficients — not the millimeter-based rational form used by SMPTE OpenLensIO. Since the coefficients vary with focal length on zoom lenses, each entry is measured at a specific focal length; renderers interpolate between entries. For prime lenses, use a single entry.",
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "additionalProperties": false,
+                    "type": "object",
+                    "properties": {
+                      "focalLength": {
+                        "description": "Focal length in millimeters at which the distortion coefficients were measured.",
+                        "type": "number",
+                        "example": 30
+                      },
+                      "k1": {
+                        "description": "First radial distortion coefficient.",
+                        "type": "number",
+                        "example": -0.28
+                      },
+                      "k2": {
+                        "description": "Second radial distortion coefficient.",
+                        "type": "number",
+                        "example": 0.09
+                      },
+                      "k3": {
+                        "description": "Third radial distortion coefficient.",
+                        "type": "number",
+                        "example": -0.01
+                      },
+                      "k4": {
+                        "description": "Fourth radial distortion coefficient.",
+                        "type": "number"
+                      },
+                      "k5": {
+                        "description": "Fifth radial distortion coefficient.",
+                        "type": "number"
+                      },
+                      "k6": {
+                        "description": "Sixth radial distortion coefficient.",
+                        "type": "number"
+                      },
+                      "p1": {
+                        "description": "First tangential distortion coefficient.",
+                        "type": "number",
+                        "example": 0.001
+                      },
+                      "p2": {
+                        "description": "Second tangential distortion coefficient.",
+                        "type": "number",
+                        "example": -0.001
+                      },
+                      "center": {
+                        "description": "Offset of the distortion center from the image center, in millimeters [x, y]. Corresponds to ∆C in SMPTE OpenLensIO.",
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        },
+                        "example": [0.01, -0.005],
+                        "minItems": 2,
+                        "maxItems": 2
+                      },
+                      "perspectiveOffset": {
+                        "description": "Offset of the center of perspective from the image center, in millimeters [x, y]. Corresponds to ∆P in SMPTE OpenLensIO and to the lens shift of V-Ray, Redshift and Octane.",
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        },
+                        "example": [0, 0],
+                        "minItems": 2,
+                        "maxItems": 2
+                      },
+                      "entrancePupil": {
+                        "description": "Distance from the sensor plane to the entrance pupil, in millimeters. Corresponds to zepd in SMPTE OpenLensIO. Varies with focus and zoom.",
+                        "type": "number",
+                        "example": 85
+                      }
+                    },
+                    "required": ["focalLength"]
+                  }
+                },
+                "vignetting": {
+                  "description": "Optical vignetting as a radial polynomial, following SMPTE OpenLensIO. Since vignetting varies with focal length, aperture and focus distance on zoom lenses, each entry is measured at a specific focal length; renderers interpolate between entries. For prime lenses, use a single entry. Vignetting is relative to the image center (v(0) = 1) and does not include the absolute transmission of the lens.",
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "additionalProperties": false,
+                    "type": "object",
+                    "properties": {
+                      "focalLength": {
+                        "description": "Focal length in millimeters at which the vignetting coefficients were measured.",
+                        "type": "number",
+                        "example": 30
+                      },
+                      "aperture": {
+                        "description": "F-number at which the vignetting coefficients were measured. Vignetting changes when stopping down.",
+                        "type": "number",
+                        "example": 2.9
+                      },
+                      "focusDistance": {
+                        "description": "Focus distance in centimeters at which the vignetting coefficients were measured. Vignetting changes with focus distance.",
+                        "type": "number",
+                        "example": 1000
+                      },
+                      "a1": {
+                        "description": "Second-order vignetting coefficient.",
+                        "type": "number",
+                        "example": 0.08
+                      },
+                      "a2": {
+                        "description": "Fourth-order vignetting coefficient.",
+                        "type": "number",
+                        "example": 0.01
+                      },
+                      "a3": {
+                        "description": "Sixth-order vignetting coefficient.",
+                        "type": "number"
+                      }
+                    },
+                    "required": ["focalLength"]
+                  }
+                },
+                "chromaticAberration": {
+                  "description": "Transversal (lateral) chromatic aberration, expressed as per-channel magnification scale relative to the green channel, which is the reference (1.0). Since chromatic aberration varies with focal length on zoom lenses, each entry is measured at a specific focal length; renderers interpolate between entries. For prime lenses, use a single entry. Corresponds to the TCA coefficients of LensFun (vr/vb relative to green).",
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "additionalProperties": false,
+                    "type": "object",
+                    "properties": {
+                      "focalLength": {
+                        "description": "Focal length in millimeters at which the chromatic aberration was measured.",
+                        "type": "number",
+                        "example": 30
+                      },
+                      "red": {
+                        "description": "Magnification scale of the red channel relative to green.",
+                        "type": "number",
+                        "example": 1.0008
+                      },
+                      "blue": {
+                        "description": "Magnification scale of the blue channel relative to green.",
+                        "type": "number",
+                        "example": 0.9992
+                      }
+                    },
+                    "required": ["focalLength"]
+                  }
                 },
                 "description": { "$ref": "./description.json" }
               },
@@ -89,7 +251,7 @@
     {
       "$schema": "../../schemas/components/schemas/Lens.json",
       "header": {
-        "schemaVersion": 2.1,
+        "schemaVersion": 2.3,
         "updated": 202603101230,
         "license": "CC0 1.0 Universal",
         "origin": "https://api.physicallybased.info/v2/lenses",
@@ -103,21 +265,72 @@
             {
               "format": "FF 19-40mm",
               "focalLength": [19, 40],
-              "aperture": [2.9, 22],
+              "aperture": {
+                "fStop": [2.9, 22],
+                "transmission": 0.87
+              },
               "blades": 9,
               "closeFocus": 60
             },
             {
               "format": "FF 30-95mm",
               "focalLength": [30, 95],
-              "aperture": [2.9, 22],
+              "aperture": {
+                "fStop": [2.9, 22],
+                "transmission": 0.88
+              },
               "blades": 9,
-              "closeFocus": 80
+              "closeFocus": 80,
+              "distortion": [
+                {
+                  "focalLength": 30,
+                  "k1": -0.28,
+                  "k2": 0.09,
+                  "k3": -0.01,
+                  "p1": 0.001,
+                  "p2": -0.001,
+                  "center": [0.01, -0.005],
+                  "perspectiveOffset": [0, 0],
+                  "entrancePupil": 85
+                },
+                {
+                  "focalLength": 95,
+                  "k1": -0.05,
+                  "k2": 0.01
+                }
+              ],
+              "vignetting": [
+                {
+                  "focalLength": 30,
+                  "aperture": 2.9,
+                  "focusDistance": 1000,
+                  "a1": 0.08,
+                  "a2": 0.01
+                },
+                {
+                  "focalLength": 95,
+                  "a1": 0.02
+                }
+              ],
+              "chromaticAberration": [
+                {
+                  "focalLength": 30,
+                  "red": 1.0008,
+                  "blue": 0.9992
+                },
+                {
+                  "focalLength": 95,
+                  "red": 1.0002,
+                  "blue": 0.9998
+                }
+              ]
             },
             {
               "format": "FF 85-215mm",
               "focalLength": [85, 215],
-              "aperture": [2.9, 22],
+              "aperture": {
+                "fStop": [2.9, 22]
+              },
               "blades": 9,
               "closeFocus": 150
             }

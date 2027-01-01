@@ -2,7 +2,7 @@
   "$schema": "../../schemas/components/schemas/Lens.json",
   "header": {
     "schemaVersion": 2.3,
-    "updated": 202612090821,
+    "updated": 202701011510,
     "license": "CC0 1.0 Universal",
     "origin": "https://api.physicallybased.info/v2/lenses",
     "deprecated": false
@@ -15,7 +15,9 @@
         {
           "format": "60 mm",
           "focalLength": [60],
-          "aperture": [2, 22],
+          "aperture": {
+            "fStop": [2, 22]
+          },
           "blades": 6,
           "closeFocus": 60
         }
@@ -37,9 +39,111 @@
         {
           "format": "50mm f/1.8 STM",
           "focalLength": [50],
-          "aperture": [1.8, 22],
+          "aperture": {
+            "fStop": [1.8, 22]
+          },
           "blades": 7,
-          "closeFocus": 35
+          "closeFocus": 35,
+          "distortion": [
+            {
+              "focalLength": 50,
+              "k1": 0.8612296276505617,
+              "k2": -28.379349207342266,
+              "k3": 432.35422128609747,
+              "k4": -3461.8087458486657,
+              "k5": 13850.795739547477,
+              "k6": -21810.979299346553
+            }
+          ],
+          "vignetting": [
+            {
+              "focalLength": 50,
+              "aperture": 1.8,
+              "focusDistance": 1000,
+              "a1": -1.5829,
+              "a2": 1.2949,
+              "a3": -0.5012
+            },
+            {
+              "focalLength": 50,
+              "aperture": 1.8,
+              "focusDistance": 100000,
+              "a1": -1.5829,
+              "a2": 1.2949,
+              "a3": -0.5012
+            },
+            {
+              "focalLength": 50,
+              "aperture": 2.5,
+              "focusDistance": 1000,
+              "a1": -0.0364,
+              "a2": -1.3199,
+              "a3": 0.7328
+            },
+            {
+              "focalLength": 50,
+              "aperture": 2.5,
+              "focusDistance": 100000,
+              "a1": -0.0364,
+              "a2": -1.3199,
+              "a3": 0.7328
+            },
+            {
+              "focalLength": 50,
+              "aperture": 3.5,
+              "focusDistance": 1000,
+              "a1": -0.4165,
+              "a2": 0.4098,
+              "a3": -0.4114
+            },
+            {
+              "focalLength": 50,
+              "aperture": 3.5,
+              "focusDistance": 100000,
+              "a1": -0.4165,
+              "a2": 0.4098,
+              "a3": -0.4114
+            },
+            {
+              "focalLength": 50,
+              "aperture": 5,
+              "focusDistance": 1000,
+              "a1": -0.3328,
+              "a2": -0.0205,
+              "a3": 0.0859
+            },
+            {
+              "focalLength": 50,
+              "aperture": 5,
+              "focusDistance": 100000,
+              "a1": -0.3328,
+              "a2": -0.0205,
+              "a3": 0.0859
+            },
+            {
+              "focalLength": 50,
+              "aperture": 22,
+              "focusDistance": 1000,
+              "a1": -0.3209,
+              "a2": -0.0747,
+              "a3": 0.1209
+            },
+            {
+              "focalLength": 50,
+              "aperture": 22,
+              "focusDistance": 100000,
+              "a1": -0.3209,
+              "a2": -0.0747,
+              "a3": 0.1209
+            }
+          ],
+          "chromaticAberration": [
+            {
+              "focalLength": 50,
+              "red": 1.0000409,
+              "blue": 0.9999893
+            }
+          ]
         }
       ],
       "references": [
@@ -55,6 +159,13 @@
           "url": "https://en.wikipedia.org/w/index.php?title=Canon_EF_50mm_lens&oldid=1340007443#EF50mm_f/1.8_STM",
           "publisher": "Wikipedia, The Free Encyclopedia",
           "accessed": "2026-03-28"
+        },
+        {
+          "title": "LensFun database",
+          "publisher": "LensFun project",
+          "author": "Github Contributors",
+          "url": "https://github.com/lensfun/lensfun/blob/master/data/db/slr-canon.xml",
+          "accessed": "2027-01-01"
         }
       ],
       "tags": ["prime"]
@@ -66,7 +177,9 @@
         {
           "format": "50mm",
           "focalLength": [18],
-          "aperture": [2.3, 22],
+          "aperture": {
+            "fStop": [2.3, 22]
+          },
           "blades": 9,
           "closeFocus": 60,
           "squeezeFactor": 1.8
@@ -89,7 +202,9 @@
         {
           "format": "FF 18mm",
           "focalLength": [18],
-          "aperture": [1.4, 22],
+          "aperture": {
+            "fStop": [1.4, 22]
+          },
           "blades": 9,
           "closeFocus": 60
         }
@@ -111,21 +226,27 @@
         {
           "format": "FF 19-40mm",
           "focalLength": [19, 40],
-          "aperture": [2.9, 22],
+          "aperture": {
+            "fStop": [2.9, 22]
+          },
           "blades": 9,
           "closeFocus": 60
         },
         {
           "format": "FF 30-95mm",
           "focalLength": [30, 95],
-          "aperture": [2.9, 22],
+          "aperture": {
+            "fStop": [2.9, 22]
+          },
           "blades": 9,
           "closeFocus": 80
         },
         {
           "format": "FF 85-215mm",
           "focalLength": [85, 215],
-          "aperture": [2.9, 22],
+          "aperture": {
+            "fStop": [2.9, 22]
+          },
           "blades": 9,
           "closeFocus": 150
         }
@@ -147,7 +268,9 @@
         {
           "format": "20mm f/1.8 G",
           "focalLength": [20],
-          "aperture": [1.8, 22],
+          "aperture": {
+            "fStop": [1.8, 22]
+          },
           "blades": 9,
           "closeFocus": 18
         }
